@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "maple",
   "name": "Kello Guide",
-  "description": "How to use Kello, the AI sourcing service for lean hiring teams, and Kello Alpha. Send a role, get up to 20 people with reasons, and meet the ones who say yes.",
+  "description": "How to use Kello Alpha, the AI recruiting copilot. Describe who you need in plain English and search 830M+ people and 57M companies.",
   "colors": {
     "primary": "#9b5d98",
     "light": "#f5eff5",
@@ -40,61 +40,10 @@
     }
   },
   "search": {
-    "prompt": "Ask about sending a role, your list, outreach or Alpha"
+    "prompt": "Ask about searching, results, usage or connected apps"
   },
   "navigation": {
     "tabs": [
-      {
-        "tab": "Kello",
-        "icon": "user-check",
-        "groups": [
-          {
-            "group": "Get started",
-            "pages": [
-              "index",
-              "kello/quickstart",
-              "kello/how-it-works"
-            ]
-          },
-          {
-            "group": "Your brief",
-            "pages": [
-              "kello/write-a-great-brief",
-              "kello/brief-templates"
-            ]
-          },
-          {
-            "group": "Your list and feedback",
-            "pages": [
-              "kello/your-list",
-              "kello/how-kello-evaluates",
-              "kello/feedback",
-              "kello/feedback-playbook"
-            ]
-          },
-          {
-            "group": "Outreach and interviews",
-            "pages": [
-              "kello/outreach",
-              "kello/interviews-and-references"
-            ]
-          },
-          {
-            "group": "Team and trust",
-            "pages": [
-              "kello/team",
-              "kello/trust"
-            ]
-          },
-          {
-            "group": "Help",
-            "pages": [
-              "kello/troubleshooting",
-              "kello/for-candidates"
-            ]
-          }
-        ]
-      },
       {
         "tab": "Kello Alpha",
         "icon": "magnifying-glass",
@@ -102,6 +51,7 @@
           {
             "group": "Get started",
             "pages": [
+              "index",
               "alpha/overview",
               "alpha/finding-people",
               "alpha/better-results",
@@ -149,7 +99,7 @@
   "redirects": [
     {
       "source": "/quickstart",
-      "destination": "/kello/quickstart"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/platform/talent_pool",
@@ -161,7 +111,7 @@
     },
     {
       "source": "/platform/code_analysis",
-      "destination": "/kello/how-kello-evaluates"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/platform/search",
@@ -177,19 +127,19 @@
     },
     {
       "source": "/platform/data_security",
-      "destination": "/kello/trust"
+      "destination": "https://kello.ai/privacy-policy"
     },
     {
       "source": "/integrations/overview",
-      "destination": "/kello/team"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/integrations/ats/:slug*",
-      "destination": "/kello/team"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/integrations/linkedin_outreach",
-      "destination": "/kello/outreach"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/integrations/:slug*",
@@ -209,43 +159,43 @@
     },
     {
       "source": "/kello/example-profiles",
-      "destination": "/kello/write-a-great-brief"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/short-or-empty-lists",
-      "destination": "/kello/your-list"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/next-lists",
-      "destination": "/kello/feedback"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/outreach-setup",
-      "destination": "/kello/outreach"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/candidate-experience",
-      "destination": "/kello/outreach"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/outreach-status",
-      "destination": "/kello/outreach"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/first-conversations",
-      "destination": "/kello/interviews-and-references"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/reference-checks",
-      "destination": "/kello/interviews-and-references"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/contact-details",
-      "destination": "/kello/interviews-and-references"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/ats",
-      "destination": "/kello/team"
+      "destination": "https://kello.ai"
     },
     {
       "source": "/kello/billing",
@@ -257,11 +207,11 @@
     },
     {
       "source": "/kello/data-privacy",
-      "destination": "/kello/trust"
+      "destination": "https://kello.ai/privacy-policy"
     },
     {
       "source": "/kello/fairness",
-      "destination": "/kello/trust"
+      "destination": "https://kello.ai/privacy-policy"
     },
     {
       "source": "/alpha/first-search",
@@ -317,11 +267,71 @@
     },
     {
       "source": "/learn/for-candidates",
-      "destination": "/kello/for-candidates"
+      "destination": "https://kello.ai/about"
     },
     {
       "source": "/learn/:slug*",
       "destination": "/"
+    },
+    {
+      "source": "/kello/quickstart",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/how-it-works",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/write-a-great-brief",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/brief-templates",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/your-list",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/how-kello-evaluates",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/feedback",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/feedback-playbook",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/outreach",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/interviews-and-references",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/team",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/troubleshooting",
+      "destination": "https://kello.ai"
+    },
+    {
+      "source": "/kello/trust",
+      "destination": "https://kello.ai/privacy-policy"
+    },
+    {
+      "source": "/kello/for-candidates",
+      "destination": "https://kello.ai/about"
+    },
+    {
+      "source": "/kello/:slug*",
+      "destination": "https://kello.ai"
     }
   ],
   "footer": {
@@ -347,8 +357,8 @@
         "header": "Contact",
         "items": [
           {
-            "label": "source@kello.ai",
-            "href": "mailto:source@kello.ai"
+            "label": "support@kello.ai",
+            "href": "mailto:support@kello.ai"
           },
           {
             "label": "Careers",
