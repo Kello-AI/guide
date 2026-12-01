@@ -1,9 +1,8 @@
 # Kello Guide (guide.kello.ai)
 
-Mintlify docs for Kello. Two tabs:
+Mintlify docs for Kello Alpha, the self-serve search app.
 
-- **Kello**: the done-for-you sourcing service (customers, power users).
-- **Kello Alpha**: the self-serve search app.
+The done-for-you sourcing service pages (`/kello/*`) were removed when Kello moved to the agency model. Their URLs 301-redirect to kello.ai (see the end of `redirects` in `docs.json`). Don't reuse `/kello/*` paths for new pages without removing those redirects.
 
 ## Run locally
 
@@ -29,6 +28,6 @@ mint broken-links
 
 ## When facts change
 
-Pricing and the FAQ live on kello.ai, not here. When a product fact changes (limits, timings, outreach), update the page, `llms.txt`, then search the repo for the old value.
+Pricing and the FAQ live on kello.ai, not here. When a product fact changes (limits, timings, data coverage), update the page, `llms.txt`, then search the repo for the old value.
 
 `_blog-drafts/` holds buyer-facing articles for kello.ai/blog. They aren't published by Mintlify (see `.mintignore`).
